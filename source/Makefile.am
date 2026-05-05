@@ -43,7 +43,7 @@ endif
 endif
 
 if FEATURE_RDKB_WAN_MANAGER
-gw_prov_utopia_LDFLAGS += -lhal_ethsw
+gw_prov_utopia_LDFLAGS += -lhal_ethsw -lhal_platform -lledmanager
 endif
 
 if ONESTACK_PRODUCT_REQ

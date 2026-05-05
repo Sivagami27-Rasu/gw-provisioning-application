@@ -90,9 +90,9 @@
 #include <telemetry_busmessage_sender.h>
 #include "safec_lib_common.h"
 
-#if defined(_XB6_PRODUCT_REQ_) || defined(_CBR2_PRODUCT_REQ_) || defined(_RDKB_GLOBAL_PRODUCT_REQ_)
+//#if defined(_XB6_PRODUCT_REQ_) || defined(_CBR2_PRODUCT_REQ_) || defined(_RDKB_GLOBAL_PRODUCT_REQ_)
 #include "platform_hal.h"
-#endif
+//#endif
 
 #ifdef _ONESTACK_PRODUCT_REQ_
 #include <rdkb_feature_mode_gate.h>
